@@ -166,6 +166,10 @@ tests/                         offline tests: python3 -m unittest
 install.sh                     install, --dry-run, --uninstall
 ```
 
+## Contributing
+
+Every change starts as an issue, and the pull request that makes it says `Closes #N`. See [CONTRIBUTING.md](https://github.com/thesiclab/.github/blob/main/CONTRIBUTING.md) for labels, signed commits and how reviews work.
+
 ## Credit
 
 Built by The SiC Lab (Dan Pittman and Mabus). Drawn by Mabus and its agents.
